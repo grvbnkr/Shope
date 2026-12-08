@@ -1,0 +1,200 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f6f6f2;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  background: #244638;
+  color: white;
+  cursor: pointer;
+}
+
+strong {
+  margin: 20px;
+  color: #244638;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 7%;
+  background: white;
+}
+
+header h2 {
+  color: #244638;
+}
+
+header button {
+  margin-left: auto;
+}
+
+.hero {
+  padding: 60px 8%;
+  background: #e4ede5;
+}
+
+.hero h1 {
+  font-size: 55px;
+  margin: 15px 0;
+}
+
+.filters {
+  padding: 25px 7%;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.filters input,
+.filters select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.products {
+  padding: 10px 7% 50px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+}
+
+.product {
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+}
+
+.product img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+.product small {
+  color: #777;
+  text-transform: capitalize;
+}
+
+.product h3 {
+  font-size: 15px;
+  min-height: 55px;
+}
+
+.product-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.details {
+  margin-top: 10px;
+  background: transparent;
+  color: #244638;
+  padding-left: 0;
+}
+
+.message {
+  text-align: center;
+  padding: 30px;
+}
+
+.error {
+  color: red;
+}
+
+.cart-section {
+  margin: 20px 7% 50px;
+  padding: 25px;
+  background: white;
+  border-radius: 8px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-item button {
+  margin: 5px 8px;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: #0009;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.modal {
+  position: relative;
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modal img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+
+.close {
+  float: right;
+}
+
+@media (max-width: 600px) {
+  header span {
+    display: none;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 10px 4%;
+    gap: 10px;
+  }
+
+  .product {
+    padding: 10px;
+  }
+
+  .product img {
+    height: 130px;
+  }
+
+  .product-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
